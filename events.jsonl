@@ -1,0 +1,4 @@
+{"event_id":"R1","time":"2026-01-12T09:11:00Z","source":"resolver","asset":"workload-a","domain":"sync.example.invalid","decision":"BLOCK","observation":"Repeated DNS queries matched the configured resolver firewall rule."}
+{"event_id":"R2","time":"2026-01-12T09:13:00Z","source":"resolver","asset":"workload-b","domain":"sync.example.invalid","decision":"ALLOW","rcode":"NOERROR","observation":"The resolver returned an answer."}
+{"event_id":"F1","time":"2026-01-12T09:16:00Z","source":"vpc-flow","asset":"workload-b","eni":"eni-fixture-b","destination":"192.0.2.44","destination_port":443,"protocol":"tcp","action":"ACCEPT","observation":"An ENI flow was permitted. The record contains no application payload."}
+{"event_id":"I1","time":"2026-01-12T09:20:00Z","source":"cloudtrail","asset":"workload-b","session":"example-workload-role/fixture-session-b","event":"ListBuckets","observation":"This action is outside the fixture workload's expected API profile."}
