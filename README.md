@@ -22,3 +22,9 @@
 ### Evidence fixture
 
 [events.jsonl](events.jsonl) contains four normalized, fictional records corresponding to the table above. Use `workload-b` as the pivot. The expected timeline contains event IDs R2, F1 and I1 in that order. All three records warrant investigation. None contains the contents of an alleged data transfer. The fixture uses a reserved domain and documentation-range IP address.
+
+## Reproduce the timeline
+
+Run `python timeline.py workload-b` for the full matching records in UTC order and `python -m unittest discover -v` to check the [expected event IDs](expected-timelines.json). Run the query again for `workload-a` to inspect the excluded DNS block. None of the four records establishes a transfer of sensitive data.
+
+[Critical-service recovery tabletop](recovery-exercise.md) gives a separate financial-services exercise with dependencies, decision owners, and recovery checks.

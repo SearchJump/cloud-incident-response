@@ -1,0 +1,5 @@
+{
+  "workload-a": ["R1"],
+  "workload-b": ["R2", "F1", "I1"],
+  "unseen-asset": []
+}
