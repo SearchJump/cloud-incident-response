@@ -1,6 +1,6 @@
 # Investigating unusual DNS activity from an AI workload
 
-**Incident decision record · fictional tabletop.** A support API running on EC2 starts querying an unfamiliar domain. Two workloads generate similar DNS traffic. Only one receives successful answers. The incident lead must decide what to contain and what the evidence supports.
+**Incident response tabletop exercise.** A support API running on EC2 starts querying an unfamiliar domain. Two workloads generate similar DNS traffic. Only one receives successful answers. The incident lead must decide what to contain and what the evidence supports.
 
 | Synthetic evidence (UTC) | Interpretation | Next decision |
 | --- | --- | --- |
@@ -21,7 +21,7 @@
 
 ### Evidence fixture
 
-[events.jsonl](events.jsonl) contains four normalized, fictional records corresponding to the table above. Use `workload-b` as the pivot. The expected timeline contains event IDs R2, F1 and I1 in that order. All three records warrant investigation. None contains the contents of an alleged data transfer. The fixture uses a reserved domain and documentation-range IP address.
+[events.jsonl](events.jsonl) contains four normalized, synthetic events corresponding to the table above. Use `workload-b` as the pivot. The expected timeline contains event IDs R2, F1 and I1 in that order. All three records warrant investigation. None contains the contents of an alleged data transfer. The fixture uses a reserved domain and documentation-range IP address.
 
 ## Reproduce the timeline
 
