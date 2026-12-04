@@ -1,6 +1,6 @@
 # Critical-service recovery tabletop
 
-This fictional exercise uses no employer systems or records. An identity incident interrupts a back-office payments service. Decide when to resume writes while preserving evidence.
+This tabletop exercise uses a synthetic payments-service scenario. An identity incident interrupts a back-office payments service. Decide when to resume writes while preserving evidence.
 
 | Dependency | Required before | Decision and verification |
 | --- | --- | --- |
